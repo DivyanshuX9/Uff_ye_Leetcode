@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0322-coin-change](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0486-predict-the-winner) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0322-coin-change) |
 | [0486-predict-the-winner](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0486-predict-the-winner) |
 | [0940-distinct-subsequences-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1143-longest-common-subsequence](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/1143-longest-common-subsequence) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0210-course-schedule-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [0322-coin-change](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0322-coin-change) |
 | [3310-remove-methods-from-project](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
@@ -375,4 +378,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0070-climbing-stairs) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
