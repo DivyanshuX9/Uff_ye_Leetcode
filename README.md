@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0204-count-primes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0486-predict-the-winner) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0115-distinct-subsequences) |
 | [0131-palindrome-partitioning](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0213-house-robber-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0213-house-robber-ii) |
@@ -367,4 +369,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
