@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0142-linked-list-cycle-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0146-lru-cache) |
 ## Two Pointers
@@ -303,12 +304,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0207-course-schedule](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0210-course-schedule-ii) |
 | [3310-remove-methods-from-project](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0207-course-schedule](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0210-course-schedule-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0301-remove-invalid-parentheses) |
@@ -397,4 +400,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0322-coin-change) |
+## Tree
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
+## Binary Tree
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/DivyanshuX9/Uff_ye_Leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 <!---LeetCode Topics End-->
